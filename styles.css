@@ -1,5 +1,4 @@
 body {
-    color: #222222;
     font-family: Arial, Helvetica, sans-serif;
     font-size: 16px;
     margin: 0;
@@ -9,7 +8,8 @@ header {
     text-align: center;
     padding: 20px;
 }
-header h1 {color: #315b43; margin-bottom: 5px;}
+header h1 {color: #315b43; margin-bottom: 5px;
+}
 nav {
     background-color: #315b43;
     padding: 10px;
@@ -21,12 +21,14 @@ nav a {
     margin: 10px;
     padding: 5px;
 }
-nav a:hover {text-decoration: underline;}
+nav a:hover {text-decoration: underline;
+}
 main {
     background-color: white;
     max-width: 900px;
     margin: 20px auto;
     padding: 20px 30px;
+    
 }
 h2 {
     color: #315b43;
@@ -34,7 +36,8 @@ h2 {
     padding-bottom: 5px;
     margin-top: 28px;
 }
-a {color: #245b83;}
+a {color: #245b83;
+}
 footer {
     background-color: #dce8dc;
     text-align: center;
